@@ -1,0 +1,22 @@
+@font-face {
+	font-family: 'Noto Sans Thaana';
+	src: url('../fonts/NotoSansThaana.ttf') format('truetype');
+	font-weight: 100 900;
+	font-style: normal;
+	font-display: swap;
+}
+
+#comments,
+.comments-area,
+.comment-respond,
+.comment-list,
+.comment-body,
+.comment-content,
+.comment-author,
+.comment-metadata,
+#commentform label,
+#commentform textarea,
+#commentform input,
+#commentform .submit {
+	font-family: 'Noto Sans Thaana', sans-serif;
+}
